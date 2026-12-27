@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CERBERUS</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="brand">
+      <img src="assets/logo.png" alt="" onerror="this.style.display='none'" />
+      <span>CERBERUS</span>
+    </div>
+    <button id="newChat" class="btn">+ New chat</button>
+    <div class="label">History</div>
+    <ul id="history"></ul>
+    <button id="settingsBtn" class="btn ghost">⚙ Settings</button>
+  </aside>
+
+  <main>
+    <header>
+      <button id="toggle" class="icon" title="Toggle sidebar">☰</button>
+      <span class="title">Law · Inventory · Threat</span>
+    </header>
+
+    <section id="messages"></section>
+
+    <div id="composer">
+      <div class="chips" id="chips"></div>
+      <div class="box">
+        <textarea id="input" rows="1" placeholder="Ask about your network's security exposure..."></textarea>
+        <button id="send" class="send">➤</button>
+      </div>
+    </div>
+  </main>
+
+  <div id="modal" class="hidden">
+    <div class="card">
+      <h3>Settings</h3>
+      <label>Prompt configuration
+        <select id="promptCfg">
+          <option value="structured">Structured (few-shot, cite sources)</option>
+          <option value="plain">Plain</option>
+        </select>
+      </label>
+      <button id="clearAll" class="btn ghost">Clear all history</button>
+      <button id="closeModal" class="btn">Close</button>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
